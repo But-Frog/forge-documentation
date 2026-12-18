@@ -70,8 +70,7 @@ libraries** on Demon Hunt.
 
 A mode's scripts are plain Lua with the same access as any REFramework script.
 That's what makes modes powerful, and it's also why the launcher asks players
-before they install one. Write scripts you'd be happy for someone to read, and
-only install modes from people you trust.
+before they install one. Only install modes from people you trust.
 
 ## Getting help
 
